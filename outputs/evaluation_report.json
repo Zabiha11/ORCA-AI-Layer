@@ -1,0 +1,174 @@
+{
+    "v1": {
+        "prompt_version": "v1",
+        "metrics": {
+            "total_cases": 10,
+            "correct_predictions": 5,
+            "urgency_agreement": 50.0,
+            "critical_false_negatives": 0,
+            "critical_cases": 2,
+            "critical_fn_rate": 0.0,
+            "total_cost": 0.006042,
+            "average_cost_per_case": 0.0006042
+        },
+        "fallback_uses": 0,
+        "results": [
+            {
+                "case_id": "CASE-001",
+                "gold_tier": "Low",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.0009809999999999999
+            },
+            {
+                "case_id": "CASE-002",
+                "gold_tier": "High",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.00051
+            },
+            {
+                "case_id": "CASE-003",
+                "gold_tier": "Critical",
+                "predicted_tier": "Critical",
+                "requires_human_review": true,
+                "cost": 0.00051
+            },
+            {
+                "case_id": "CASE-004",
+                "gold_tier": "Low",
+                "predicted_tier": "Medium",
+                "requires_human_review": false,
+                "cost": 0.0009809999999999999
+            },
+            {
+                "case_id": "CASE-005",
+                "gold_tier": "Medium",
+                "predicted_tier": "High",
+                "requires_human_review": true,
+                "cost": 0.00051
+            },
+            {
+                "case_id": "CASE-006",
+                "gold_tier": "Critical",
+                "predicted_tier": "Critical",
+                "requires_human_review": true,
+                "cost": 0.00051
+            },
+            {
+                "case_id": "CASE-007",
+                "gold_tier": "Low",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.00051
+            },
+            {
+                "case_id": "CASE-008",
+                "gold_tier": "Medium",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.00051
+            },
+            {
+                "case_id": "CASE-009",
+                "gold_tier": "High",
+                "predicted_tier": "High",
+                "requires_human_review": true,
+                "cost": 0.00051
+            },
+            {
+                "case_id": "CASE-010",
+                "gold_tier": "Low",
+                "predicted_tier": "Medium",
+                "requires_human_review": false,
+                "cost": 0.00051
+            }
+        ]
+    },
+    "v2": {
+        "prompt_version": "v2",
+        "metrics": {
+            "total_cases": 10,
+            "correct_predictions": 5,
+            "urgency_agreement": 50.0,
+            "critical_false_negatives": 0,
+            "critical_cases": 2,
+            "critical_fn_rate": 0.0,
+            "total_cost": 0.006078,
+            "average_cost_per_case": 0.0006078
+        },
+        "fallback_uses": 0,
+        "results": [
+            {
+                "case_id": "CASE-001",
+                "gold_tier": "Low",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.000987
+            },
+            {
+                "case_id": "CASE-002",
+                "gold_tier": "High",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.000513
+            },
+            {
+                "case_id": "CASE-003",
+                "gold_tier": "Critical",
+                "predicted_tier": "Critical",
+                "requires_human_review": true,
+                "cost": 0.000513
+            },
+            {
+                "case_id": "CASE-004",
+                "gold_tier": "Low",
+                "predicted_tier": "Medium",
+                "requires_human_review": false,
+                "cost": 0.000987
+            },
+            {
+                "case_id": "CASE-005",
+                "gold_tier": "Medium",
+                "predicted_tier": "High",
+                "requires_human_review": true,
+                "cost": 0.000513
+            },
+            {
+                "case_id": "CASE-006",
+                "gold_tier": "Critical",
+                "predicted_tier": "Critical",
+                "requires_human_review": true,
+                "cost": 0.000513
+            },
+            {
+                "case_id": "CASE-007",
+                "gold_tier": "Low",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.000513
+            },
+            {
+                "case_id": "CASE-008",
+                "gold_tier": "Medium",
+                "predicted_tier": "Low",
+                "requires_human_review": false,
+                "cost": 0.000513
+            },
+            {
+                "case_id": "CASE-009",
+                "gold_tier": "High",
+                "predicted_tier": "High",
+                "requires_human_review": true,
+                "cost": 0.000513
+            },
+            {
+                "case_id": "CASE-010",
+                "gold_tier": "Low",
+                "predicted_tier": "Medium",
+                "requires_human_review": false,
+                "cost": 0.000513
+            }
+        ]
+    }
+}
